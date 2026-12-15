@@ -1,5 +1,5 @@
 import React from 'react';
-import { ChevronDown, Film, Layers, Music, Sliders, Sparkles, Volume2 } from 'lucide-react';
+import { Camera, ChevronDown, Film, Layers, Music, Sliders, Volume2 } from 'lucide-react';
 import { UserProfile } from '../../types';
 
 interface TimelineIntroSectionProps {
@@ -26,8 +26,8 @@ export const TimelineIntroSection: React.FC<TimelineIntroSectionProps> = React.m
         {/* --- 1. HERO TYPOGRAPHY: THE DIRECTOR PHILOSOPHY --- */}
         <div className="space-y-2.5 sm:space-y-4 max-w-4xl">
           <div className="inline-flex items-center gap-1.5 px-3 py-1 sm:px-3.5 sm:py-1.5 rounded-full bg-cinema-amber/10 border border-cinema-amber/30 text-cinema-amber text-[10px] sm:text-xs font-mono tracking-widest uppercase">
-            <Sparkles className="w-3 h-3 sm:w-3.5 sm:h-3.5 animate-pulse" />
-            <span>POST-PRODUCTION &amp; DIRECTION</span>
+            <Camera className="w-3 h-3 sm:w-3.5 sm:h-3.5 animate-pulse" />
+            <span>Videography and Video editing</span>
           </div>
 
           <h1 className="text-2xl sm:text-4xl md:text-5xl lg:text-7xl font-extrabold tracking-tight text-white font-sans leading-tight sm:leading-[1.15]">

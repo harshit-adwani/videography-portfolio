@@ -32,7 +32,7 @@ export const MasterpieceOutroSection: React.FC<MasterpieceOutroSectionProps> = R
             LET&apos;S CREATE THE NEXT MASTERPIECE.
           </h2>
           <p className="text-xs sm:text-sm md:text-base text-neutral-400 max-w-2xl mx-auto font-sans leading-relaxed">
-            From the initial storyboard and camera rig to the final color grade and sound mix. Available worldwide for commercial direction, narrative cinema, and brand campaigns.
+            Taking projects from early storyboards and on-set camera work through to final color and sound. Open for commercial work, short films, and brand content.
           </p>
         </div>
 

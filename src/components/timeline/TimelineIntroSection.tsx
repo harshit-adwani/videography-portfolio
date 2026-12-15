@@ -16,25 +16,25 @@ export const TimelineIntroSection: React.FC<TimelineIntroSectionProps> = React.m
   return (
     <section 
       id="intro-timeline"
-      className="relative min-h-[calc(100svh-3rem)] sm:min-h-screen w-full flex flex-col justify-between sm:justify-center items-center px-4 sm:px-8 safe-section-pt pb-8 sm:py-20 overflow-hidden bg-obsidian-950 scroll-mt-20 sm:scroll-mt-24"
+      className="relative min-h-[100svh] sm:min-h-screen w-full flex flex-col justify-between sm:justify-center items-center px-4 sm:px-8 safe-section-pt pb-10 sm:py-20 overflow-hidden bg-obsidian-950 scroll-mt-20 sm:scroll-mt-24"
     >
       {/* Background Subtle Grid & Horizon Glow */}
       <div className="absolute inset-0 pointer-events-none bg-[radial-gradient(ellipse_at_50%_40%,rgba(245,158,11,0.06)_0%,rgba(0,0,0,0)_70%)]" />
       <div className="absolute inset-0 pointer-events-none bg-[linear-gradient(to_right,rgba(255,255,255,0.02)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.02)_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_50%,#000_70%,transparent_100%)]" />
 
-      <div className="relative z-10 w-full max-w-6xl mx-auto flex flex-col items-center text-center space-y-6 sm:space-y-12">
+      <div className="relative z-10 w-full max-w-6xl mx-auto flex-1 sm:flex-none flex flex-col justify-between sm:justify-center items-center text-center gap-6 sm:gap-0 sm:space-y-12">
         {/* --- 1. HERO TYPOGRAPHY: THE DIRECTOR PHILOSOPHY --- */}
-        <div className="space-y-2.5 sm:space-y-4 max-w-4xl">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 sm:px-3.5 sm:py-1.5 rounded-full bg-cinema-amber/10 border border-cinema-amber/30 text-cinema-amber text-[10px] sm:text-xs font-mono tracking-widest uppercase">
-            <Camera className="w-3 h-3 sm:w-3.5 sm:h-3.5 animate-pulse" />
+        <div className="space-y-4 max-w-4xl pt-2 sm:pt-0">
+          <div className="inline-flex items-center gap-1.5 px-3 py-1 sm:px-3.5 sm:py-1.5 rounded-full bg-cinema-amber/10 border border-cinema-amber/30 text-cinema-amber text-[11px] sm:text-xs font-mono tracking-widest uppercase">
+            <Camera className="w-3.5 h-3.5 animate-pulse" />
             <span>Videography and Video editing</span>
           </div>
 
-          <h1 className="text-2xl sm:text-4xl md:text-5xl lg:text-7xl font-extrabold tracking-tight text-white font-sans leading-tight sm:leading-[1.15]">
+          <h1 className="text-[2.25rem] sm:text-4xl md:text-5xl lg:text-7xl font-extrabold tracking-tight text-white font-sans leading-[1.12] sm:leading-[1.15]">
             I create, direct and shape visual experiences.
           </h1>
 
-          <p className="text-xs sm:text-base md:text-xl font-mono text-neutral-400 tracking-wide font-medium">
+          <p className="text-sm sm:text-base md:text-xl font-mono text-neutral-400 tracking-wide font-medium">
             Film <span className="text-cinema-amber">·</span> Content <span className="text-cinema-amber">·</span> Motion <span className="text-cinema-amber">·</span> Creative Direction
           </p>
 
